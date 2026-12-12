@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ICT — The Nervous System of the Modern World</title>
+<meta name="description" content="An animated editorial presentation on Information and Communication Technology." />
+<meta name="theme-color" content="#06070a" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<header class="topbar">
+  <a class="brand" href="#s1"><span class="brand__mark"></span><span class="brand__text">ICT<span class="brand__slash">/</span>2026</span></a>
+  <div class="topbar__meta">
+    <span>Information &amp; Communication Technology</span>
+    <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false">Motion: on</button>
+  </div>
+</header>
+
+<div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+<nav class="rail" aria-label="Slide navigation"></nav>
+<main id="deck">
+
+<section class="slide slide--cover" id="s1" data-slide>
+  <canvas class="cover-canvas" id="coverCanvas" aria-hidden="true"></canvas>
+  <div class="cover-glow" aria-hidden="true"></div>
+  <div class="cover__inner">
+    <p class="kicker" data-reveal>Presentation &middot; 16 frames &middot; 6 min read</p>
+    <h1 class="cover__title"><span class="char-line"><span class="char">I</span><span class="char">C</span><span class="char">T</span></span></h1>
+    <p class="cover__sub">
+      <span class="line"><span>The nervous system</span></span>
+      <span class="line"><span>of the modern world.</span></span>
+    </p>
+    <div class="cover__foot">
+      <div class="cover__meta"><span class="dot"></span><span>Information &middot; Communication &middot; Technology</span></div>
+      <a class="scroll-hint" href="#s2"><span>Scroll to begin</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 4v15M6 14l6 6 6-6"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="cover__edge" aria-hidden="true">00 &mdash; 15</div>
+</section>
+
+<section class="slide slide--statement" id="s2" data-slide>
+  <div class="statement__inner">
+    <h2 class="statement__text" data-words>Every message you send is light, travelling through glass, faster than you can blink.</h2>
+    <div class="statement__strip" data-reveal>
+      <img src="img/fibre-web.jpg" alt="Fibre-optic strands carrying light" loading="lazy" />
+      <img src="img/globe-web.jpg" alt="Glowing network around the globe" loading="lazy" />
+      <img src="img/sphere-web.jpg" alt="A sphere dissolving into particles" loading="lazy" />
+    </div>
+    <p class="statement__foot" data-reveal>This deck is about the layer that connects everything else.</p>
+  </div>
+</section>
+
+<section class="slide slide--split" id="s3" data-slide>
+  <aside class="slide__label" data-reveal><span class="slide__num">01</span><span class="slide__name">Definition</span></aside>
+  <div class="split__body">
+    <h2 class="h2" data-reveal>Three words, one machine.</h2>
+    <div class="defs">
+      <article class="def" data-reveal><span class="def__idx">01</span><div><h3>Information</h3><p>Data given meaning. A price, a scan, a photograph, a heartbeat.</p></div></article>
+      <article class="def" data-reveal><span class="def__idx">02</span><div><h3>Communication</h3><p>The movement of that meaning between people, machines and places.</p></div></article>
+      <article class="def" data-reveal><span class="def__idx">03</span><div><h3>Technology</h3><p>The hardware, software and networks that make the movement possible.</p></div></article>
+    </div>
+    <div class="chain" data-reveal>
+      <div class="chain__track"><span class="chain__pulse" id="chainPulse"></span></div>
+      <ul class="chain__steps"><li>Capture</li><li>Store</li><li>Move</li><li>Decide</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide slide--organs" id="s4" data-slide>
+  <div class="organs__head">
+    <aside class="slide__label" data-reveal><span class="slide__num">02</span><span class="slide__name">Anatomy</span></aside>
+    <h2 class="h2" data-reveal>The four organs of ICT.</h2>
+    <p class="lede" data-reveal>Remove one and the system stops breathing.</p>
+  </div>
+  <div class="organ-grid">
+    <article class="organ" data-tilt>
+      <span class="organ__ring"></span>
+      <svg class="organ__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="24" cy="24" r="4"/><circle cx="24" cy="24" r="10" opacity=".55"/><circle cx="24" cy="24" r="16" opacity=".28"/><circle cx="24" cy="24" r="22" opacity=".14"/></svg>
+      <h3>Sensing</h3><p>Sensors, cameras, keystrokes, GPS. The physical world becomes data.</p><span class="organ__tag">input</span>
+    </article>
+    <article class="organ" data-tilt>
+      <span class="organ__ring"></span>
+      <svg class="organ__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="9" y="9" width="30" height="30" rx="6"/><path d="M9 18h30M9 28h30M18 9v30M28 9v30"/></svg>
+      <h3>Storing</h3><p>Databases, cloud, memory. The past stays available and searchable.</p><span class="organ__tag">memory</span>
+    </article>
+    <article class="organ" data-tilt>
+      <span class="organ__ring"></span>
+      <svg class="organ__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M4 24h10l4-10 6 20 4-10h16"/><circle cx="10" cy="24" r="2" fill="currentColor" stroke="none"/><circle cx="38" cy="24" r="2" fill="currentColor" stroke="none"/></svg>
+      <h3>Moving</h3><p>Fibre, 5G, satellites. Distance becomes a design choice, not a limit.</p><span class="organ__tag">network</span>
+    </article>
+    <article class="organ" data-tilt>
+      <span class="organ__ring"></span>
+      <svg class="organ__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M24 6v10M24 32v10M6 24h10M32 24h10"/><circle cx="24" cy="24" r="8"/><path d="M19 24l3 3 6-6"/></svg>
+      <h3>Deciding</h3><p>Algorithms and AI. Information turns into an action, not a report.</p><span class="organ__tag">output</span>
+    </article>
+  </div>
+</section>
+
+<section class="slide slide--halves" id="s5" data-slide>
+  <div class="halves__media">
+    <img src="img/fibre-web.jpg" alt="Fibre-optic cables" data-parallax="0.12" loading="lazy" />
+    <span class="halves__caption">Submarine cable landing &mdash; the visible half of the internet.</span>
+  </div>
+  <div class="halves__panel">
+    <aside class="slide__label" data-reveal><span class="slide__num">03</span><span class="slide__name">Structure</span></aside>
+    <h2 class="h2" data-reveal>Two halves, one system.</h2>
+    <div class="halves__cols">
+      <div class="halves__col" data-reveal><h3>The visible half</h3><ul><li>Devices you touch</li><li>Screens and interfaces</li><li>Apps and the people using them</li></ul></div>
+      <div class="halves__col" data-reveal><h3>The invisible half</h3><ul><li>Data centres and undersea cables</li><li>TCP/IP, HTTPS, DNS</li><li>Electricity &mdash; the real fuel</li></ul></div>
+    </div>
+    <p class="lede" data-reveal>You see the top layer. You depend on the bottom one.</p>
+  </div>
+</section>
+
+<section class="slide slide--numbers" id="s6" data-slide>
+  <aside class="slide__label" data-reveal><span class="slide__num">04</span><span class="slide__name">Scale</span></aside>
+  <h2 class="h2" data-reveal>Everyone, all at once.</h2>
+  <div class="numbers">
+    <div class="number" data-reveal>
+      <span class="number__value"><span data-count="5.6" data-decimals="1">0</span><span class="number__unit">B</span></span>
+      <p>people online &mdash; about 68% of humanity</p>
+    </div>
+    <div class="number" data-reveal>
+      <span class="number__value"><span data-count="90">0</span><span class="number__unit">%</span></span>
+      <p>of the world&rsquo;s data was created in the last few years</p>
+    </div>
+    <div class="number" data-reveal>
+      <span class="number__value"><span data-count="195">0</span></span>
+      <p>countries joined by one undersea cable network</p>
+    </div>
+  </div>
+  <p class="numbers__quote" data-reveal>The network is not a tool you use. It is the floor you stand on.</p>
+  <div class="numbers__ring" aria-hidden="true"></div>
+</section>
+
+<section class="slide slide--chart" id="s7" data-slide>
+  <div class="chart__head">
+    <aside class="slide__label" data-reveal><span class="slide__num">05</span><span class="slide__name">Growth</span></aside>
+    <h2 class="h2" data-reveal>Five billion in fifteen years.</h2>
+    <p class="lede" data-reveal>Internet users worldwide, in billions. Source: ITU estimates.</p>
+  </div>
+  <figure class="chart" id="chart" data-reveal>
+    <svg viewBox="0 0 900 380" role="img" aria-label="Line chart of internet users from 2010 to 2025">
+      <defs>
+        <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#5ef2d6" /><stop offset="55%" stop-color="#7c5cff" /><stop offset="100%" stop-color="#ffb86b" />
+        </linearGradient>
+        <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#7c5cff" stop-opacity=".34" /><stop offset="100%" stop-color="#7c5cff" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <g class="grid" stroke="rgba(255,255,255,.08)" stroke-width="1">
+        <line x1="60" y1="40" x2="860" y2="40"/><line x1="60" y1="115" x2="860" y2="115"/>
+        <line x1="60" y1="190" x2="860" y2="190"/><line x1="60" y1="265" x2="860" y2="265"/>
+        <line x1="60" y1="330" x2="860" y2="330"/>
+      </g>
+      <g class="axis-labels" fill="rgba(255,255,255,.42)" font-size="13" font-family="Inter Tight, sans-serif">
+        <text x="20" y="44">6B</text><text x="20" y="119">4.5B</text><text x="20" y="194">3B</text>
+        <text x="20" y="269">1.5B</text><text x="20" y="334">0</text>
+        <text x="60" y="362">2010</text><text x="320" y="362">2015</text><text x="580" y="362">2020</text><text x="810" y="362">2025</text>
+      </g>
+      <path id="areaPath" class="chart__area" d="" fill="url(#areaGrad)" />
+      <path id="linePath" class="chart__line" d="" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" />
+      <g id="dots"></g>
+    </svg>
+    <figcaption class="chart__legend"><span class="chart__key"></span> Internet users, billions <span class="chart__now">2025 &middot; 5.6B</span></figcaption>
+  </figure>
+</section>
+
+<section class="slide slide--image" id="s8" data-slide>
+  <img class="slide__bg" src="img/globe-web.jpg" alt="Network nodes around a wireframe globe" data-parallax="0.1" loading="lazy" />
+  <div class="slide__scrim"></div>
+  <div class="image__body">
+    <p class="kicker" data-reveal>06 &middot; Consequence</p>
+    <h2 class="display" data-reveal>Distance is now<br />a design choice.</h2>
+    <p class="lede lede--bright" data-reveal>Six billion people, one thin layer of glass and light between them.</p>
+  </div>
+</section>
+
+<section class="slide slide--packets" id="s9" data-slide>
+  <div class="packets__head">
+    <aside class="slide__label" data-reveal><span class="slide__num">07</span><span class="slide__name">Mechanics</span></aside>
+    <h2 class="h2" data-reveal>How a message travels.</h2>
+  </div>
+  <div class="packets__grid">
+    <div class="packets__viz" data-reveal>
+      <svg viewBox="0 0 520 300" aria-hidden="true">
+        <path id="packetPath" d="M40 240 C 140 240, 150 70, 260 70 S 380 240, 480 60" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1.5" stroke-dasharray="4 6" />
+        <circle id="packetA" r="5" fill="#5ef2d6" />
+        <circle id="packetB" r="4" fill="#7c5cff" />
+        <circle id="packetC" r="3.5" fill="#ffb86b" />
+        <g font-family="Inter Tight, sans-serif" font-size="12" fill="rgba(255,255,255,.55)">
+          <text x="22" y="272">you</text><text x="452" y="40">them</text>
+        </g>
+      </svg>
+      <span class="packets__hint">packets, not a single stream</span>
+    </div>
+    <ol class="steps">
+      <li data-reveal><span>01</span><div><h3>Chop</h3><p>Your message is cut into numbered packets.</p></div></li>
+      <li data-reveal><span>02</span><div><h3>Route</h3><p>Each packet takes the cheapest path, not the shortest.</p></div></li>
+      <li data-reveal><span>03</span><div><h3>Reassemble</h3><p>They arrive in order at the other end, in milliseconds.</p></div></li>
+      <li data-reveal><span>04</span><div><h3>Seal</h3><p>HTTPS wraps the exchange in a key only the receiver holds.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide slide--economy" id="s10" data-slide>
+  <aside class="slide__label" data-reveal><span class="slide__num">08</span><span class="slide__name">Economy</span></aside>
+  <h2 class="h2" data-reveal>The engine under every other engine.</h2>
+  <div class="bars">
+    <div class="bar-row" data-reveal><span class="bar-row__label">Digital share of global GDP</span><div class="bar"><span class="bar__fill" data-width="62"></span></div><span class="bar-row__value">~15%</span></div>
+    <div class="bar-row" data-reveal><span class="bar-row__label">Jobs touched by digital tools</span><div class="bar"><span class="bar__fill" data-width="83"></span></div><span class="bar-row__value">~2 in 3</span></div>
+    <div class="bar-row" data-reveal><span class="bar-row__label">Growth premium for connected economies</span><div class="bar"><span class="bar__fill" data-width="44"></span></div><span class="bar-row__value">+1.5pp</span></div>
+  </div>
+  <ul class="econ-notes">
+    <li data-reveal>ICT raises productivity in farming, health, banking and logistics.</li>
+    <li data-reveal>It creates work in code, data and design &mdash; and removes work that is routine.</li>
+    <li data-reveal>Countries that build the infrastructure grow faster than those that wait.</li>
+  </ul>
+</section>
+
+<section class="slide slide--tradeoff" id="s11" data-slide>
+  <aside class="slide__label" data-reveal><span class="slide__num">09</span><span class="slide__name">Trade-off</span></aside>
+  <h2 class="h2" data-reveal>The bill that comes with it.</h2>
+  <div class="tradeoff">
+    <article class="tradeoff__side tradeoff__side--gain" data-reveal>
+      <h3>What we gain</h3>
+      <ul><li>Instant access to knowledge</li><li>Remote work and telemedicine</li><li>Cheaper payments, wider markets</li><li>A voice for people without one</li></ul>
+    </article>
+    <article class="tradeoff__side tradeoff__side--cost" data-reveal>
+      <h3>What we pay</h3>
+      <ul><li>Cybercrime and data leaks</li><li>Misinformation at scale</li><li>A widening digital divide</li><li>Attention sold as a product</li></ul>
+    </article>
+  </div>
+  <p class="lede" data-reveal>Neither side is optional. Design decides which one dominates.</p>
+</section>
+
+<section class="slide slide--quote" id="s12" data-slide>
+  <blockquote class="quote">
+    <p class="quote__text" data-words>Technology is neither good nor bad; nor is it neutral.</p>
+    <cite data-reveal>Melvin Kranzberg &middot; First law of technology</cite>
+  </blockquote>
+  <div class="quote__orb" aria-hidden="true"></div>
+</section>
+
+<section class="slide slide--future" id="s13" data-slide>
+  <aside class="slide__label" data-reveal><span class="slide__num">10</span><span class="slide__name">Horizon</span></aside>
+  <h2 class="h2" data-reveal>What comes next.</h2>
+  <div class="timeline">
+    <span class="timeline__line"><span class="timeline__fill"></span></span>
+    <article class="t-item" data-reveal><span class="t-item__year">2026</span><h3>AI everywhere</h3><p>The interface becomes a conversation, not a screen full of buttons.</p></article>
+    <article class="t-item" data-reveal><span class="t-item__year">2028</span><h3>5G and 6G</h3><p>Latency close to zero. Machines coordinate in real time.</p></article>
+    <article class="t-item" data-reveal><span class="t-item__year">2030</span><h3>IoT at scale</h3><p>Billions of sensors, from farms to factories to hospitals.</p></article>
+    <article class="t-item" data-reveal><span class="t-item__year">2035</span><h3>Quantum</h3><p>A new lock, and a new key, for everything we have encrypted.</p></article>
+  </div>
+</section>
+
+<section class="slide slide--image slide--image-right" id="s14" data-slide>
+  <img class="slide__bg" src="img/sphere-web.jpg" alt="A sphere dissolving into particles" data-parallax="0.1" loading="lazy" />
+  <div class="slide__scrim"></div>
+  <div class="image__body">
+    <p class="kicker" data-reveal>11 &middot; Direction</p>
+    <h2 class="display" data-reveal>The invisible<br />decade.</h2>
+    <p class="lede lede--bright" data-reveal>The next interface will not be a screen. It will be the room.</p>
+  </div>
+</section>
+
+<section class="slide slide--takeaway" id="s15" data-slide>
+  <div class="takeaway__inner">
+    <aside class="slide__label" data-reveal><span class="slide__num">12</span><span class="slide__name">Takeaway</span></aside>
+    <h2 class="takeaway__text" data-words>ICT is not a subject you study once. It is the environment you now live inside.</h2>
+    <div class="takeaway__grid">
+      <p data-reveal>Understand the layer, and every other system makes more sense.</p>
+      <p data-reveal>Build for the invisible half, not only the visible one.</p>
+      <p data-reveal>Ask who pays the bill before you ship the feature.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide slide--end" id="s16" data-slide>
+  <canvas class="cover-canvas" id="endCanvas" aria-hidden="true"></canvas>
+  <div class="end__inner">
+    <p class="kicker" data-reveal>End of deck</p>
+    <h2 class="end__title" data-reveal>Thank you.</h2>
+    <p class="end__sub" data-reveal>Questions, arguments and better ideas are welcome.</p>
+    <div class="end__actions" data-reveal>
+      <button class="btn" id="restartBtn" type="button">Back to start</button>
+      <span class="end__credit">ICT &middot; The nervous system of the modern world &middot; 2026</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="keys" aria-hidden="true">
+  <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> navigate</span>
+  <span><kbd>Home</kbd> start</span>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
