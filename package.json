@@ -1,0 +1,12 @@
+{
+  "name": "ict-deck-presentation",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static 16-frame animated ICT presentation deck.",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
